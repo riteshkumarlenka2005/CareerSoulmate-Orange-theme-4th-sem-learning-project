@@ -1,0 +1,9 @@
+
+{
+  "name": "CareerSoulmate",
+  "description": "Your Personalized Life & Career Guide. Discover, validate, and confidently choose your ideal career path with AI-driven insights and interactive roadmaps.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
